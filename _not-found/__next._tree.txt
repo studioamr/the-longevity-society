@@ -1,4 +1,4 @@
-:HL["/the-longevity-society/_next/static/chunks/23sk8n-7kxdzl.css","style"]
+:HL["/the-longevity-society/_next/static/chunks/1y68pfobcecv-.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"VJL64f4hqArrqIgzgB5Wh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"peiZN7kvX6_c1zktooOU6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
